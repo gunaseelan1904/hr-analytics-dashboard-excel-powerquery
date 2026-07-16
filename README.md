@@ -1,4 +1,4 @@
-# HR Analytics Dashboard (Excel + Power Query)
+# HR Analytics Dashboard
 
 ## Project Overview
 
